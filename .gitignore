@@ -1,0 +1,57 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.envrc
+.aws/
+.ssh/
+secrets/
+credentials*.json
+secrets*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python environments, caches, builds and test output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local investigations and provider output. Keep packaged fixtures separate.
+/config/
+/config.json
+/cases/
+/data/
+/datasets/
+/private/
+/exports/
+/reports/
+/output/
+/pyrat-demo/
+*.sqlite*
+*.db
+*.log
+*.pcap
+*.pcapng
+
+# Editor, OS and temporary files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*~
+/cli/_tmp2.txt

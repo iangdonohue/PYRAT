@@ -1,0 +1,4 @@
+typer
+platformdirs
+shodan
+python-dotenv
